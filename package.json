@@ -1,0 +1,16 @@
+{
+  "name": "evinced-home-assignment",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@evinced/js-playwright-sdk": "file:../../../Downloads/js-playwright-sdk-2.39.0.tgz",
+    "@playwright/test": "^1.56.1"
+  }
+}
